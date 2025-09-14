@@ -1,0 +1,79 @@
+.header,
+.nav,
+.main,
+.side,
+.adv,
+.footer {
+    background-color: aqua;
+    border: solid tomato;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.header {
+    grid-area: header;
+}
+
+.nav {
+    grid-area: nav;
+}
+
+.main {
+    grid-area: main;
+}
+
+.side {
+    grid-area: side;
+}
+
+.adv {
+    grid-area: adv;
+}
+
+.footer {
+    grid-area: footer;
+}
+
+.container {
+    display: grid;
+    gap: 25px;
+
+    grid-template-areas:
+        " header  header  header  header"
+        " nav     main    main    side"
+        " nav      main    main    adv"
+        "  footer  footer   footer  footer";
+
+
+}
+@media screen and (max-width:576px) {
+    .container{
+        grid-template-areas: 
+          "header"
+          "nav"
+          "main"
+          "side"
+          "adv"
+          "footer"
+
+        ;
+    }
+    
+}
+@media screen and (min-width:576px) and (max-width:992px) {
+
+    .container{ 
+
+        grid-template-areas: 
+          "header header header "
+          "nav nav nav "
+         " side main main "
+          "adv footer footer "
+        ;
+
+    } 
+    
+          
+
+    
+}
